@@ -1,6 +1,10 @@
 GPIO
 ====
 
+> [!WARNING]
+> **This repository was archived on 14 December 2026.** It is read-only, and no longer maintained or supported.
+> 
+
 APL Code for using GPIO (typically via quick2wire interface boards).
 
 To use the Morse code example, you will require:
